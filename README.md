@@ -1,4 +1,4 @@
-# Muhammad Rahmah — Developer Portfolio
+# Rahmat Muhammad — Developer Portfolio
 
 A personal portfolio showcasing my frontend development work, selected projects, skills, and learning journey.
 
@@ -6,7 +6,7 @@ A personal portfolio showcasing my frontend development work, selected projects,
 
 ## About
 
-I'm Muhammad Rahmah, a frontend developer who enjoys turning ideas into clear, useful, and thoughtful web experiences. I build with HTML, CSS, JavaScript, React, and Next.js, and I'm currently developing my Python skills through practical projects.
+I'm Rahmat Muhammad, a frontend developer who enjoys turning ideas into clear, useful, and thoughtful web experiences. I build with HTML, CSS, JavaScript, React, and Next.js, and I'm currently developing my Python skills through practical projects.
 
 This portfolio is designed to introduce my work, make it easy to explore my projects, and provide a simple way to get in touch.
 
@@ -68,4 +68,4 @@ You can also use the contact form on the live website.
 
 ---
 
-*Designed and built by Muhammad Rahmah. Always learning, building, and improving.*
+*Designed and built by Rahmat Muhammad. Always learning, building, and improving.*
