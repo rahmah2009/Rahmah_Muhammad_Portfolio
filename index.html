@@ -85,7 +85,7 @@ if(contactForm){
     const submit=document.getElementById('contact-submit');
     const wa=document.getElementById('wa-after');
     const formId='xlgvqpye';
-    const whatsappNumber='YOUR_WHATSAPP_NUMBER';
+    const whatsappNumber='2349112773600';
     if(!formId){
       status.textContent='Form setup is incomplete. Please try again later.';
       status.classList.add('error');return;
@@ -98,7 +98,7 @@ if(contactForm){
       if(!response.ok)throw new Error(result.errors?.map(e=>e.message).join(', ')||'Unable to send right now.');
       status.textContent='Message sent successfully! Thank you for reaching out ♡';
       contactForm.reset();
-      if(whatsappNumber!=='YOUR_WHATSAPP_NUMBER'){
+      if(whatsappNumber){
         const msg='Hi Muhammad! I sent a message through your portfolio.\nName: '+data.get('name')+'\nEmail: '+data.get('email')+'\nTopic: '+data.get('topic')+'\nMessage: '+data.get('message');
         wa.href='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(msg);
         wa.classList.add('show');
